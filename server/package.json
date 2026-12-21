@@ -26,8 +26,8 @@
     "start": "node dist/main.js"
   },
   "dependencies": {
-    "blind-relay": "^1.6.1",
-    "hyperdht": "^6.34.1"
+    "blind-relay": "^1.6.2",
+    "hyperdht": "^6.37.0"
   },
   "devDependencies": {
     "@types/node": "^22.18.0",
